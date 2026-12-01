@@ -338,11 +338,11 @@ Her gece İstanbul saatiyle bir atasözü seçilir ve bir güvenlik dersiyle yor
 <!-- ATASOZU:START -->
 ```bash
 ┌──(pireburak㉿kali)-[~]
-└─$ fortune tr-atasozleri --gun 334
-📜  "Söz gümüşse sükût altındır."
-🛡️  └─> Hata mesajları da az konuşmalı; stack trace sızdırma.
+└─$ fortune tr-atasozleri --gun 335
+📜  "Bugünün işini yarına bırakma."
+🛡️  └─> Bugünün yamasını da.
 ```
-<sub>🕰️ Son güncelleme: 30.11.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
+<sub>🕰️ Son güncelleme: 01.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
 <!-- ATASOZU:END -->
 
 <!-- ═══════════════════════════════ ROADMAP ═══════════════════════════════ -->
