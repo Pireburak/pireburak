@@ -338,11 +338,11 @@ Her gece İstanbul saatiyle bir atasözü seçilir ve bir güvenlik dersiyle yor
 <!-- ATASOZU:START -->
 ```bash
 ┌──(pireburak㉿kali)-[~]
-└─$ fortune tr-atasozleri --gun 336
-📜  "Tatlı dil yılanı deliğinden çıkarır."
-🛡️  └─> Sosyal mühendislik de öyle; oltalamaya dikkat.
+└─$ fortune tr-atasozleri --gun 337
+📜  "Duvarın da kulağı var."
+🛡️  └─> Şifrelenmemiş trafiğin de: her yerde TLS.
 ```
-<sub>🕰️ Son güncelleme: 02.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
+<sub>🕰️ Son güncelleme: 03.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
 <!-- ATASOZU:END -->
 
 <!-- ═══════════════════════════════ ROADMAP ═══════════════════════════════ -->
