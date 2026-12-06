@@ -338,11 +338,11 @@ Her gece İstanbul saatiyle bir atasözü seçilir ve bir güvenlik dersiyle yor
 <!-- ATASOZU:START -->
 ```bash
 ┌──(pireburak㉿kali)-[~]
-└─$ fortune tr-atasozleri --gun 339
-📜  "Her yiğidin bir yoğurt yiyişi vardır."
-🛡️  └─> Her saldırganın bir TTP'si: MITRE ATT&CK.
+└─$ fortune tr-atasozleri --gun 340
+📜  "Keskin sirke küpüne zarar."
+🛡️  └─> Agresif tarama hem hedefi hem seni yakar; rate limit koy.
 ```
-<sub>🕰️ Son güncelleme: 05.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
+<sub>🕰️ Son güncelleme: 06.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
 <!-- ATASOZU:END -->
 
 <!-- ═══════════════════════════════ ROADMAP ═══════════════════════════════ -->
