@@ -338,11 +338,11 @@ Her gece İstanbul saatiyle bir atasözü seçilir ve bir güvenlik dersiyle yor
 <!-- ATASOZU:START -->
 ```bash
 ┌──(pireburak㉿kali)-[~]
-└─$ fortune tr-atasozleri --gun 342
-📜  "Güvenme varlığa, düşersin darlığa."
-🛡️  └─> Güvenme varsayılan ayarlara, düşersin ihlale.
+└─$ fortune tr-atasozleri --gun 343
+📜  "Üzüm üzüme baka baka kararır."
+🛡️  └─> Yamanmamış tek sunucu bütün ağı riske atar.
 ```
-<sub>🕰️ Son güncelleme: 08.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
+<sub>🕰️ Son güncelleme: 09.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
 <!-- ATASOZU:END -->
 
 <!-- ═══════════════════════════════ ROADMAP ═══════════════════════════════ -->
