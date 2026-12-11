@@ -338,11 +338,11 @@ Her gece İstanbul saatiyle bir atasözü seçilir ve bir güvenlik dersiyle yor
 <!-- ATASOZU:START -->
 ```bash
 ┌──(pireburak㉿kali)-[~]
-└─$ fortune tr-atasozleri --gun 344
-📜  "Kervan yolda düzülür."
-🛡️  └─> Ama güvenlik yolda sonradan eklenmez.
+└─$ fortune tr-atasozleri --gun 345
+📜  "Minareyi çalan kılıfını hazırlar."
+🛡️  └─> Saldırgan da izini siler; logları merkezi tut.
 ```
-<sub>🕰️ Son güncelleme: 10.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
+<sub>🕰️ Son güncelleme: 11.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
 <!-- ATASOZU:END -->
 
 <!-- ═══════════════════════════════ ROADMAP ═══════════════════════════════ -->
