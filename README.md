@@ -338,11 +338,11 @@ Her gece İstanbul saatiyle bir atasözü seçilir ve bir güvenlik dersiyle yor
 <!-- ATASOZU:START -->
 ```bash
 ┌──(pireburak㉿kali)-[~]
-└─$ fortune tr-atasozleri --gun 349
-📜  "Damlaya damlaya göl olur."
-🛡️  └─> Küçük bilgi sızıntıları da büyük bir ihlale dönüşür.
+└─$ fortune tr-atasozleri --gun 350
+📜  "Sakla samanı, gelir zamanı."
+🛡️  └─> Logları sakla; olay müdahalesinde hepsi lazım olur.
 ```
-<sub>🕰️ Son güncelleme: 15.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
+<sub>🕰️ Son güncelleme: 16.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
 <!-- ATASOZU:END -->
 
 <!-- ═══════════════════════════════ ROADMAP ═══════════════════════════════ -->
