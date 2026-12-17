@@ -338,11 +338,11 @@ Her gece İstanbul saatiyle bir atasözü seçilir ve bir güvenlik dersiyle yor
 <!-- ATASOZU:START -->
 ```bash
 ┌──(pireburak㉿kali)-[~]
-└─$ fortune tr-atasozleri --gun 350
-📜  "Sakla samanı, gelir zamanı."
-🛡️  └─> Logları sakla; olay müdahalesinde hepsi lazım olur.
+└─$ fortune tr-atasozleri --gun 351
+📜  "Ak akçe kara gün içindir."
+🛡️  └─> Yedek de kara gün içindir: 3-2-1 kuralını unutma.
 ```
-<sub>🕰️ Son güncelleme: 16.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
+<sub>🕰️ Son güncelleme: 17.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
 <!-- ATASOZU:END -->
 
 <!-- ═══════════════════════════════ ROADMAP ═══════════════════════════════ -->
