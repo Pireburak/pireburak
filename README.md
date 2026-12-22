@@ -338,11 +338,11 @@ Her gece İstanbul saatiyle bir atasözü seçilir ve bir güvenlik dersiyle yor
 <!-- ATASOZU:START -->
 ```bash
 ┌──(pireburak㉿kali)-[~]
-└─$ fortune tr-atasozleri --gun 355
-📜  "Bir musibet bin nasihatten iyidir."
-🛡️  └─> Her olay bir post-mortem, her post-mortem bir ders.
+└─$ fortune tr-atasozleri --gun 356
+📜  "Ne ekersen onu biçersin."
+🛡️  └─> Input'u doğrulamazsan SQL injection biçersin.
 ```
-<sub>🕰️ Son güncelleme: 21.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
+<sub>🕰️ Son güncelleme: 22.12.2026 · İstanbul saatiyle her gece otomatik yenilenir.</sub>
 <!-- ATASOZU:END -->
 
 <!-- ═══════════════════════════════ ROADMAP ═══════════════════════════════ -->
